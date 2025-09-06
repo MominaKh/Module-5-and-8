@@ -11,7 +11,7 @@ import errorHandler from './middleware/errorHandler.js';
 // Route imports
 import contentLibraryRoutes from './routes/contentLibrary.js';
 import userRetentionRoutes from './routes/userRetention.js';
-import postsRoutes from './routes/posts.js';
+
 
 // Load environment variables
 dotenv.config();
@@ -71,7 +71,7 @@ app.get('/api/health', (req, res) => {
 // API Routes
 app.use('/api/content', contentLibraryRoutes);
 app.use('/api/retention', userRetentionRoutes);
-app.use('/api/posts', postsRoutes);
+
 
 // 404 handler for undefined routes
 app.use(/.*/, (req, res) => {
